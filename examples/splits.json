@@ -1,0 +1,40 @@
+{
+  "samples": [
+    {
+      "id": "old",
+      "start": 1,
+      "label_end": 3
+    },
+    {
+      "id": "overlap",
+      "start": 4,
+      "label_end": 11
+    },
+    {
+      "id": "test-a",
+      "start": 10,
+      "label_end": 13
+    },
+    {
+      "id": "test-b",
+      "start": 12,
+      "label_end": 14
+    },
+    {
+      "id": "later",
+      "start": 20,
+      "label_end": 21
+    }
+  ],
+  "windows": [
+    {
+      "start": 10,
+      "end": 15
+    },
+    {
+      "start": 20,
+      "end": 25
+    }
+  ],
+  "gap": 1
+}
